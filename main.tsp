@@ -14,11 +14,11 @@ using TypeSpec.M365.Copilot.Agents;
 @instructions(Prompts.INSTRUCTIONS)
 // Uncomment this part to add a conversation starter to the agent.
 // This will be shown to the user when the agent is first created.
-// @conversationStarter(#{
-//   title: "Get latest issues",
-//   text: "Get the latest issues from GitHub" 
-// })
+@conversationStarter(#{
+  title: "Get latest issues",
+  text: "Get the latest issues from GitHub" 
+})
 namespace atktypespectemplate {  
   // Uncomment this part to include custom actions in the agent
-  // op searchIssues is global.GitHubAPI.searchIssues;
+  op searchIssues is global.GitHubAPI.searchIssues;
 }
